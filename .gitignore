@@ -1,0 +1,16 @@
+# Python Environments
+venv/
+**/__pycache__/
+*.pyc
+
+# Node & Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# Docker & OS
+.DS_Store
+Thumbs.db
+
+# Secrets (Good habit even if we don't have one yet)
+.env
